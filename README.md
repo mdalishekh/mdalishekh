@@ -20,7 +20,7 @@ Alongside backend development, I have hands-on experience building AI-powered ap
 
 <h2> A bit About Me </h2>
 
-- BCA graduate from Magadh University.
+- BCA graduate from Magadh University (Gaya, Bihar).
 - 1+ year of professional experience in Python Development.
 - Primarily focused on Backend Development and API Engineering.
 - Interested in Machine Learning, LLM integrations, and AI-powered applications.
